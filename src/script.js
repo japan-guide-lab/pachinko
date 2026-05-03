@@ -1,3 +1,3 @@
 document.getElementById("btn").addEventListener("click", () => {
-  alert("クリックされました！");
+  alert("攻略ページは準備中です！");
 });
